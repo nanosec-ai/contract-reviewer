@@ -1,0 +1,28 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 15, 2025.
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+"Confidential Information" means any non-public information disclosed by either party to the other, including but not limited to business plans, technical data, trade secrets, customer lists, and financial information.
+
+2. OBLIGATIONS OF RECEIVING PARTY
+2.1 The Receiving Party agrees to hold all Confidential Information in strict confidence.
+2.2 The Receiving Party shall not disclose Confidential Information to any third party without prior written consent of the Disclosing Party.
+2.3 The Receiving Party shall use Confidential Information solely for the purpose of evaluating a potential business relationship.
+
+3. EXCLUSIONS
+3.1 Confidential Information does not include information that: (a) is or becomes publicly available through no fault of the Receiving Party; (b) was known to the Receiving Party prior to disclosure; (c) is independently developed without use of Confidential Information.
+
+4. PROTECTIVE COVENANTS
+4.1 During the term of this Agreement and for a period of twenty-four (24) months following its termination, the Receiving Party shall not, directly or indirectly, engage in, own, manage, operate, control, be employed by, consult for, or participate in any business that competes with the Disclosing Party's business within a 100-mile radius of any of the Disclosing Party's offices.
+4.2 The Receiving Party further agrees not to solicit, recruit, or hire any employees or contractors of the Disclosing Party for a period of twenty-four (24) months following termination.
+
+5. TERM
+5.1 This Agreement shall remain in effect for three (3) years from the Effective Date.
+5.2 Obligations of confidentiality shall survive termination for five (5) years.
+
+6. REMEDIES
+6.1 The parties acknowledge that breach of this Agreement may cause irreparable harm and that monetary damages may be insufficient. The non-breaching party shall be entitled to seek injunctive relief.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of New York.

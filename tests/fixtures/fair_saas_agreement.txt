@@ -1,0 +1,29 @@
+SOFTWARE AS A SERVICE AGREEMENT
+
+Effective Date: January 1, 2025
+
+1. SERVICE DESCRIPTION
+Provider agrees to provide Customer with access to the CloudSync platform ("Service") for data synchronization and backup purposes.
+
+2. TERM AND TERMINATION
+2.1 This Agreement shall commence on the Effective Date and continue for a period of one (1) year ("Initial Term").
+2.2 Either party may terminate this Agreement with thirty (30) days written notice prior to the end of any renewal period.
+2.3 The Agreement will automatically renew for successive one (1) year periods unless either party provides written notice of non-renewal at least thirty (30) days before the end of the then-current term.
+
+3. FEES AND PAYMENT
+3.1 Customer shall pay the fees as set forth in the applicable Order Form.
+3.2 Provider may increase fees upon thirty (30) days written notice prior to the start of any renewal term. Customer may terminate in lieu of accepting any fee increase.
+
+4. DATA OWNERSHIP
+4.1 Customer retains all rights, title, and interest in Customer Data. Provider acquires no rights to Customer Data except the limited right to process it to provide the Service.
+4.2 Upon termination, Provider shall make Customer Data available for export for thirty (30) days, after which it will be securely deleted.
+
+5. CONFIDENTIALITY
+5.1 Each party agrees to hold the other party's Confidential Information in confidence and not to disclose it to third parties except as necessary to perform obligations under this Agreement.
+
+6. LIABILITY
+6.1 Each party's total aggregate liability under this Agreement shall not exceed the total fees paid by Customer in the twelve (12) months preceding the claim.
+6.2 Neither party shall be liable for indirect, incidental, or consequential damages.
+
+7. GOVERNING LAW
+This Agreement shall be governed by the laws of the State of Delaware.
